@@ -458,3 +458,24 @@ const llmsLines = [
 writeFileSync(join(dist, 'llms.txt'), llmsLines.join('\n'))
 
 console.log(`seo: ${routes.length} pages written for ${SITE_URL}`)
+
+// Discovery manifest for AI agents (https://agenticresourcediscovery.org). Without this file the
+// request falls through to index.html, which fails Lighthouse's "Agentic Browsing" check.
+const HOST = new URL(SITE_URL).hostname
+mkdirSync(join(root, 'dist/.well-known'), { recursive: true })
+writeFileSync(
+  join(root, 'dist/.well-known/ai-catalog.json'),
+  JSON.stringify({
+    specVersion: '1.0',
+    entries: [{
+      identifier: `urn:air:${HOST}:site-guide`,
+      displayName: `${SITE_NAME} site guide`,
+      type: 'text/markdown',
+      url: `${SITE_URL}/llms.txt`,
+      representativeQueries: [
+        'What services does Apex Studios offer hotels, lodges and restaurants?',
+        'How do I contact Apex Studios?',
+      ],
+    }],
+  }, null, 2),
+)
