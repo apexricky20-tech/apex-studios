@@ -5,9 +5,9 @@ const words = [
   'Automation',
   'Branding',
   'Selected Work',
-  'Hotels',
-  'Lodges',
-  'Restaurants',
+  'Shops',
+  'Services',
+  'Hospitality',
 ]
 
 function Star() {

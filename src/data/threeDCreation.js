@@ -1,6 +1,6 @@
 export const threeDCreation = {
   path: '/3d-creation',
-  title: '3D Creation for Hotels, Lodges and Restaurants in Kenya | Apex Studios',
+  title: '3D Creation for Businesses in Kenya | Apex Studios',
   description:
     '3D creation for businesses in Kenya: product and dish renders, room and space visuals, 3D logos and interactive 3D for your website, made before anything is built or photographed.',
   label: 'Services',
@@ -21,7 +21,7 @@ export const threeDCreation = {
         },
         {
           h: 'Rooms and spaces',
-          p: 'A lodge room, a restaurant interior or a renovation shown before the work starts, so guests and owners can see the idea clearly.'
+          p: 'A lodge room, a restaurant interior or a renovation shown before the work starts, so customers and owners can see the idea clearly.'
         },
         {
           h: 'Logos and brand objects in 3D',

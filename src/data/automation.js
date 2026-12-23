@@ -1,11 +1,11 @@
 export const automation = {
   title: 'Business Automation in Kenya | Apex Studios',
   description:
-    'Automation for hotels, restaurants and businesses in Kenya: online ordering flows, WhatsApp and email notifications, enquiry routing and admin dashboards.',
+    'Automation for businesses in Kenya: online ordering flows, WhatsApp and email notifications, enquiry routing and admin dashboards.',
   label: 'Services',
   h1: 'Automation',
   intro:
-    'Software and integrations that take over the repetitive work, like orders, enquiries and confirmations, so your team gets its hours back for guests.',
+    'Software and integrations that take over the repetitive work, like orders, enquiries and confirmations, so your team gets its hours back for customers.',
   visual: {
     src: '/automation-workflow.svg',
     alt: 'Example workflow: a website order is recorded, routed to the right branch, the branch is alerted on WhatsApp, and the order is logged on an admin dashboard',

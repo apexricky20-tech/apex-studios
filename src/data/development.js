@@ -1,17 +1,17 @@
 export const development = {
   title: 'Web Development in Kenya | Apex Studios',
   description:
-    'Fast, dependable websites and web apps for hotels, restaurants and businesses across Kenya. Content dashboards, online ordering, speed and SEO built in.',
+    'Fast, dependable websites and web apps for businesses across Kenya. Content dashboards, online ordering, speed and SEO built in.',
   label: 'Services',
   h1: 'Development',
   intro:
-    'Fast, dependable websites and web apps built in code for hotels, lodges, restaurants and other businesses across Kenya. Pages that load quickly on any phone, and that you can update without calling a developer.',
+    'Fast, dependable websites and web apps built in code for businesses across Kenya. Pages that load quickly on any phone, and that you can update without calling a developer.',
   sections: [
     {
       title: 'What we build',
       sub: 'Built to be used, not just looked at.',
       items: [
-        { h: 'Business websites', p: 'Hand-coded sites for hotels, lodges, restaurants and shops, structured so guests find what they need and reach you in a few taps.' },
+        { h: 'Business websites', p: 'Hand-coded sites for businesses of all kinds, structured so customers find what they need and reach you in a few taps.' },
         { h: 'Web apps', p: 'Tools that run part of your operation, such as ordering, enquiry handling or an admin area, built around how your team really works.' },
         { h: 'Online ordering', p: 'Menus and delivery flows that work on a phone, so customers can order without calling.' },
         { h: 'Content dashboards', p: 'A simple admin area where you change text, prices and photos yourself, without waiting for a developer.' },

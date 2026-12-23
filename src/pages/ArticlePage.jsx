@@ -34,7 +34,7 @@ export default function ArticlePage() {
       <aside className="mt-14 rounded-2xl border border-paper/10 p-6 md:p-8">
         <p className="text-xl font-semibold">Want this for your property?</p>
         <p className="mt-2 text-paper/70">
-          See how we build <Link to="/website-design" className="text-amber hover:underline">websites for hotels, lodges and restaurants</Link>,
+          See how we build <Link to="/website-design" className="text-amber hover:underline">websites for businesses</Link>,
           or <Link to="/contact" className="text-amber hover:underline">tell us about your project</Link>.
         </p>
       </aside>

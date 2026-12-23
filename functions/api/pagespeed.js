@@ -22,7 +22,7 @@ export async function onRequest({ request, env }) {
       /* handled below as an invalid address */
     }
     const href = normalizeUrl(body?.url)
-    if (!href) throw new HttpError(400, 'Enter your website address, for example yourlodge.co.ke')
+    if (!href) throw new HttpError(400, 'Enter your website address, for example yourbusiness.co.ke')
 
     const cache = typeof caches !== 'undefined' ? caches.default : null
     const cacheKey = new Request(`https://check.cache.invalid/psi?u=${encodeURIComponent(href)}`)

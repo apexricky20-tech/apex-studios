@@ -94,7 +94,7 @@ export default function ClosingGem() {
             Let&apos;s make your place shine
           </h2>
           <p className="mt-6 max-w-lg text-lg text-muted">
-            Tell us about your hotel, lodge or restaurant. We will reply with the next step.
+            Tell us about your business. We will reply with the next step.
           </p>
           <ClientQuote t={testimonials.find((t) => t.id === 'said')} className="mt-8 max-w-lg" />
           <CtaButtons className="cta-sheen-group mt-10" />

@@ -4,7 +4,7 @@ import { useContact } from '../lib/content'
 import { referral } from '../data/referral'
 
 const steps = [
-  ['Introduce us', 'Tell us about a hotel, lodge or restaurant that needs a website or better online bookings. Let them know you are doing it.'],
+  ['Introduce us', 'Tell us about a business that needs a website or better online bookings. Let them know you are doing it.'],
   ['We take it from there', 'We speak to them, listen to what they need and send a clear quote. You do not have to manage anything.'],
   ['You get rewarded', `If they become a paying client, you receive ${referral.reward}, ${referral.paidWhen}.`],
 ]
@@ -27,7 +27,7 @@ export default function ReferPage() {
       <title>Refer a Client | Apex Studios</title>
       <meta
         name="description"
-        content="Know a hotel, lodge or restaurant that needs a better website? Introduce them to Apex Studios and earn a reward when they become a client."
+        content="Know a business that needs a better website? Introduce them to Apex Studios and earn a reward when they become a client."
       />
       <div className="mx-auto max-w-5xl">
         <Breadcrumbs items={[{ name: 'Refer a Client' }]} />
@@ -38,7 +38,7 @@ export default function ReferPage() {
             Know a business that needs a better website?
           </h1>
           <p className="mt-8 max-w-2xl text-lg text-muted md:text-xl">
-            Introduce a hotel, lodge or restaurant to Apex Studios. If they become a client, we thank you with{' '}
+            Introduce a business to Apex Studios. If they become a client, we thank you with{' '}
             <span className="text-paper">{referral.reward}</span>.
           </p>
           <div className="mt-10 flex flex-wrap gap-4">

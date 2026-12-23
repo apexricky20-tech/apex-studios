@@ -1,7 +1,7 @@
 export const aiAssistant = {
   title: 'AI Assistant for Businesses in Kenya | Apex Studios',
   description:
-    'An AI assistant for hotels, restaurants and shops in Kenya: it answers customer questions from your own prices, hours and menu, captures bookings and orders, and hands over to your team when a person is needed.',
+    'An AI assistant for businesses in Kenya: it answers customer questions from your own prices, hours and menu, captures bookings and orders, and hands over to your team when a person is needed.',
   label: 'Services',
   h1: 'AI Assistant',
   intro:
@@ -33,7 +33,7 @@ export const aiAssistant = {
   faq: [
     { q: 'What does it cost?', a: 'There is a one-time setup fee and a monthly plan that covers hosting, usage and updates. We agree both in writing before any work starts.' },
     { q: 'Can it get things wrong?', a: 'Any AI can. That is why it only answers from details you approve, says so when it does not know, and hands over to your team instead of guessing.' },
-    { q: 'Will it replace my staff?', a: 'No. It handles repeat questions and captures requests so your team spends time on guests and customers instead.' },
+    { q: 'Will it replace my staff?', a: 'No. It handles repeat questions and captures requests so your team spends time on customers instead.' },
     { q: 'Can it work on WhatsApp?', a: 'The website assistant works out of the box. WhatsApp needs a business account and approval from Meta, which we can set up through our WhatsApp Automation service.' },
   ],
   cta: {

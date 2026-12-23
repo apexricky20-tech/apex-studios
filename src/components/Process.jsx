@@ -1,7 +1,7 @@
 import Marquee from './Marquee'
 
 const steps = [
-  ['01', 'Discovery call', 'We learn your place, your guests, and what a booking is worth to you.'],
+  ['01', 'Discovery call', 'We learn your place, your customers, and what a sale is worth to you.'],
   ['02', 'Plan and design', 'Structure, copy, and a design drawn around your brand.'],
   ['03', 'Build and test', 'Fast, responsive, checked on real phones before launch.'],
   ['04', 'Launch and handover', 'Domain, forms, analytics, and a walkthrough so you can update it yourself.'],

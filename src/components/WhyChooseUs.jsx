@@ -11,7 +11,7 @@ const values = [
   },
   {
     title: 'Crafted, Not Templated',
-    text: 'Every site is built around your place and your guests. No recycled themes and no bloat that slows a phone down.',
+    text: 'Every site is built around your place and your customers. No recycled themes and no bloat that slows a phone down.',
   },
   {
     title: 'Intentional Process',
@@ -19,7 +19,7 @@ const values = [
   },
   {
     title: 'Built to Resonate',
-    text: 'Design and words that sound like you and speak to the guests you want, so visitors feel something before they ever arrive.',
+    text: 'Design and words that sound like you and speak to the customers you want, so visitors feel something before they ever arrive.',
   },
 ]
 

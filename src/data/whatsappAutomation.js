@@ -1,7 +1,7 @@
 export const whatsappAutomation = {
   path: '/whatsapp-automation',
   title: 'WhatsApp Automation for Businesses in Kenya | Apex Studios',
-  description: 'WhatsApp automation for hotels, lodges and restaurants in Kenya: instant replies, booking and order capture, staff alerts and follow-up messages.',
+  description: 'WhatsApp automation for businesses in Kenya: instant replies, booking and order capture, staff alerts and follow-up messages.',
   label: 'Services',
   demo: 'whatsapp',
   h1: 'WhatsApp Automation',

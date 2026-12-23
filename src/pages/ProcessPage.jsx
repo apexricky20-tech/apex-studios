@@ -7,14 +7,14 @@ const steps = [
   {
     n: '01',
     title: 'Discovery call',
-    happens: 'We talk about your place, your guests and how bookings or orders reach you today. We look at what is working and what is losing you business.',
+    happens: 'We talk about your place, your customers and how bookings or orders reach you today. We look at what is working and what is losing you business.',
     need: 'A rough idea of what you offer, your current website or Google listing if you have one, and when you would like to be live.',
     get: 'A clear scope and a quote, so you know what you are paying for before we start.',
   },
   {
     n: '02',
     title: 'Plan and design',
-    happens: 'We map out the pages, tidy or write the copy, and design the site around your brand and the way your guests book.',
+    happens: 'We map out the pages, tidy or write the copy, and design the site around your brand and the way your customers book.',
     need: 'Your logo and colours if you have them, photos (phone photos are fine to start), prices, and your room or menu details.',
     get: 'A design you approve before anything is built.',
   },
@@ -137,7 +137,7 @@ export default function ProcessPage() {
           Ready to start?
         </h2>
         <p className="mx-auto mt-6 max-w-xl text-lg text-muted">
-          Tell us about your hotel, lodge or restaurant. We will reply with the next step.
+          Tell us about your business. We will reply with the next step.
         </p>
         <div className="mt-10 flex flex-wrap items-center justify-center gap-4">
           <Link

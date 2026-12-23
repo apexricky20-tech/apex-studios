@@ -13,7 +13,7 @@ const values = [
   ['Clarity', 'Plain words, simple pages and clear next steps, so a visitor always knows what to do next.'],
   ['Speed', 'Pages that load quickly on the phones and connections people actually use, checked before launch.'],
   ['Honesty', 'We say plainly what will and will not work, and we never promise a ranking or a result nobody can control.'],
-  ['Care', 'Real photos, accurate details and attention to small things, because small things are what guests notice.'],
+  ['Care', 'Real photos, accurate details and attention to small things, because small things are what customers notice.'],
   ['Planning', 'Pages, content and timing are agreed before design starts, so surprises stay rare.'],
 ]
 
@@ -26,7 +26,7 @@ export default function AboutPage() {
       <title>About Apex Studios | Nairobi Digital Studio</title>
       <meta
         name="description"
-        content="Apex Studios is a Nairobi digital studio that builds websites, M-Pesa payments, WhatsApp automation, AI assistants and brands for hotels, lodges and restaurants across Kenya."
+        content="Apex Studios is a Nairobi digital studio that builds websites, M-Pesa payments, WhatsApp automation, AI assistants and brands for businesses across Kenya."
       />
 
       <section className="px-gutter pb-24 pt-32 text-center md:pb-32 md:pt-40">
@@ -39,7 +39,7 @@ export default function AboutPage() {
         </h1>
         <p className="mx-auto mt-10 max-w-2xl text-lg text-muted md:text-xl">
           Apex Studios is a Nairobi digital studio that builds websites, M-Pesa payments, WhatsApp
-          automation, AI assistants and brands for hotels, lodges and restaurants across Kenya.
+          automation, AI assistants and brands for businesses across Kenya.
         </p>
       </section>
 
@@ -52,7 +52,7 @@ export default function AboutPage() {
           Easy to <span className="text-amber">Trust</span>.
         </h2>
         <p className="mt-10 max-w-2xl text-lg text-muted md:text-xl">
-          Guests decide quickly, usually on a phone. We build the pages, listings and brands that
+          Customers decide quickly, usually on a phone. We build the pages, listings and brands that
           help them find a place, trust it and get in touch.{' '}
           <strong className="font-medium text-paper">That is the whole job.</strong>
         </p>
@@ -64,7 +64,7 @@ export default function AboutPage() {
             From <span className="text-amber">First Call</span> to a Live Site
           </h2>
           <p className="mt-8 max-w-xl text-lg leading-relaxed text-muted">
-            Every project begins with a conversation about your business and the guests you want to
+            Every project begins with a conversation about your business and the customers you want to
             reach. We plan the pages, design them, build the site and test it on real phones, then
             hand it over with a walkthrough so you can keep it up to date.
           </p>

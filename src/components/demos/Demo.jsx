@@ -37,7 +37,7 @@ function PayScreen({ step }) {
     <>
       {/* 1. the booking page */}
       <div className={`absolute inset-x-4 top-16 ${fade} ${step >= 3 ? 'opacity-0' : 'opacity-100'}`}>
-        <p className="text-[10px] uppercase tracking-widest text-amber">Your Lodge</p>
+        <p className="text-[10px] uppercase tracking-widest text-amber">Your Business</p>
         <p className="mt-2 font-display text-xl leading-tight">Deposit to hold your room</p>
         <div className="mt-4 flex justify-between rounded-xl border border-paper/15 p-3 text-xs">
           <span className="text-paper/60">Deposit</span>
@@ -53,7 +53,7 @@ function PayScreen({ step }) {
       {/* 2 + 3. the prompt on the guest's phone */}
       <div className={`absolute inset-x-3 bottom-4 z-10 rounded-2xl border border-paper/15 bg-[#1a1a1a] p-4 shadow-2xl ${fade} ${on(step === 1 || step === 2)}`}>
         <p className="text-[10px] font-bold uppercase tracking-widest text-[#12b76a]">M-PESA</p>
-        <p className="mt-2 text-xs leading-snug">Pay <b>KES 5,000</b> to <b>Your Lodge</b>?</p>
+        <p className="mt-2 text-xs leading-snug">Pay <b>KES 5,000</b> to <b>Your Business</b>?</p>
         <p className="mt-3 text-[10px] text-paper/50">Enter your M-PESA PIN</p>
         <div className="mt-2 flex gap-2">
           {[0, 1, 2, 3].map((i) => (
@@ -102,7 +102,7 @@ function ChatScreen({ step }) {
     <div className="absolute inset-x-0 bottom-0 top-16 flex flex-col gap-2 overflow-hidden px-3 pb-3">
       <div className="mb-1 flex items-center gap-2 border-b border-paper/10 pb-2">
         <span className="flex h-7 w-7 items-center justify-center rounded-full bg-amber text-[10px] font-bold text-black">YL</span>
-        <p className="text-xs font-medium">Your Lodge<span className="block text-[10px] font-normal text-[#12b76a]">online</span></p>
+        <p className="text-xs font-medium">Your Business<span className="block text-[10px] font-normal text-[#12b76a]">online</span></p>
       </div>
       <Bubble show={step >= 0} mine>Hi, do you have a room this Friday?</Bubble>
       <Bubble show={step >= 1}>Yes, we do. Bed and breakfast from KES 6,500 a night. Would you like to book?</Bubble>

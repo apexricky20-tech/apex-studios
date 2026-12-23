@@ -15,7 +15,7 @@ import AmbientField from '../components/AmbientField'
 export default function Home() {
   return (
     <>
-      <title>Apex Studios | Websites, M-Pesa, Automation and AI for Hotels, Lodges and Restaurants</title>
+      <title>Apex Studios | Websites, M-Pesa, Automation and AI for Businesses in Kenya</title>
       <div className="relative">
         <Hero />
         <div className="relative z-10 rounded-t-3xl border-t border-paper/10 bg-ink">

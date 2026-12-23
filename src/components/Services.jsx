@@ -20,7 +20,7 @@ const pages = {
 const services = [
   {
     title: 'Website Design',
-    text: 'Websites shaped around your place: the rooms, the food, the feeling. Every page is designed so a guest can find what they need and book in a few taps.',
+    text: 'Websites shaped around your place: what you sell, how you work, the feeling. Every page is designed so a customer can find what they need and act in a few taps.',
     items: [
       'Mobile-first page design',
       'Menu, rooms and gallery layouts',
@@ -40,7 +40,7 @@ const services = [
   },
   {
     title: 'Automation',
-    text: 'Software and integrations that take over the repetitive work, like orders, enquiries and confirmations, so your team gets its hours back for guests.',
+    text: 'Software and integrations that take over the repetitive work, like orders, enquiries and confirmations, so your team gets its hours back for customers.',
     items: [
       'Online ordering and delivery flows',
       'WhatsApp and email notifications',
@@ -70,7 +70,7 @@ const services = [
   },
   {
     title: 'M-Pesa Payments',
-    text: 'Let guests pay the way they already do. A prompt on their phone settles a booking deposit or an order, and the payment is confirmed on your side automatically.',
+    text: 'Let customers pay the way they already do. A prompt on their phone settles a deposit or an order, and the payment is confirmed on your side automatically.',
     items: [
       'Pay prompts on the customer phone',
       'Booking deposits and order payments',
@@ -151,7 +151,7 @@ export default function Services({ asPage = false }) {
           <Heading className="mt-4 text-5xl md:text-7xl">{asPage ? 'Our services' : 'What we build'}</Heading>
         </div>
         <p className="max-w-md text-paper/70">
-          Twelve services with one goal: helping hotels, lodges and restaurants get found,
+          Twelve services with one goal: helping businesses get found,
           trusted and booked.
         </p>
       </div>

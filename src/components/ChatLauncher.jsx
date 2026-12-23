@@ -35,7 +35,7 @@ const PHOTO_SHRINK = { attempts: [[1024, 0.7], [800, 0.55], [640, 0.5]], maxByte
 const NUDGES = [
   [/^\/$/, 'Wondering what it costs? Ask me.', 'What does it cost?'],
   [/^\/(work|articles)/, 'Want a result like this for your place?', 'Can you build something like this for my place?'],
-  [/^\/mpesa-payments/, 'Curious how M-Pesa checkout works?', 'How does M-Pesa checkout work for a hotel or restaurant?'],
+  [/^\/mpesa-payments/, 'Curious how M-Pesa checkout works?', 'How does M-Pesa checkout work for a business like mine?'],
   [/^\/(website-design|development|automation|whatsapp-automation|ai-assistant|google-business-profile|branding|care-plans)/, 'Not sure this fits your place? Ask me.', ''],
 ]
 const NO_NUDGE = /^\/(contact|21|privacy|terms)/

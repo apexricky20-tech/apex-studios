@@ -41,7 +41,7 @@ const DEFAULT_SITE_URL = 'https://apex-studios-8xq.pages.dev'
 const SITE_URL = (process.env.SITE_URL || DEFAULT_SITE_URL).replace(/\/+$/, '')
 const SITE_NAME = 'Apex Studios'
 const SHARE_IMAGE = `${SITE_URL}/og-image.png`
-const SHARE_IMAGE_ALT = 'Apex Studios: websites, payments, automation and AI for hotels, lodges and restaurants'
+const SHARE_IMAGE_ALT = 'Apex Studios: websites, payments, automation and AI for businesses'
 
 // Pages the owner edited in the dashboard live in KV, not in src/data. So the build asks the live site
 // for them (GET /api/content is public and only returns published projects) and uses them instead of the
@@ -76,9 +76,9 @@ if (!existsSync(template)) {
   process.exit(1)
 }
 
-const HOME_TITLE = 'Apex Studios | Websites, M-Pesa, Automation and AI for Hotels, Lodges and Restaurants'
+const HOME_TITLE = 'Apex Studios | Websites, M-Pesa, Automation and AI for Businesses in Kenya'
 const HOME_DESCRIPTION =
-  'Apex Studios builds the digital systems hotels, lodges and restaurants in Kenya run on: websites, M-Pesa payments, WhatsApp automation, AI assistants and branding.'
+  'Apex Studios builds the digital systems businesses in Kenya run on: websites, M-Pesa payments, WhatsApp automation, AI assistants and branding.'
 
 const servicePages = [
   ['/website-design', websiteDesign],
@@ -96,7 +96,7 @@ const servicePages = [
 ]
 
 const routes = [
-  { path: '/', title: HOME_TITLE, description: HOME_DESCRIPTION, h1: 'Websites, payments, automation and AI for hotels, lodges and restaurants' },
+  { path: '/', title: HOME_TITLE, description: HOME_DESCRIPTION, h1: 'Websites, payments, automation and AI for businesses' },
   {
     path: '/work',
     title: 'Our Work | Apex Studios',
@@ -106,38 +106,38 @@ const routes = [
     path: '/services',
     title: 'Services | Apex Studios',
     description:
-      'Website design, development, automation, M-Pesa payments, WhatsApp automation, AI assistants, branding, Google Business Profile, website care plans, 3D creation, UI/UX design and motion design for hotels, lodges and restaurants in Kenya.',
+      'Website design, development, automation, M-Pesa payments, WhatsApp automation, AI assistants, branding, Google Business Profile, website care plans, 3D creation, UI/UX design and motion design for businesses in Kenya.',
   },
   ...servicePages.map(([path, p]) => ({ path, title: p.title, description: p.description })),
   {
     path: '/free-check',
-    title: 'Free Website Speed and SEO Check for Hotels and Restaurants | Apex Studios',
+    title: 'Free Website Speed and SEO Check for Businesses | Apex Studios',
     description:
-      'Test your hotel, lodge or restaurant website for free. See how fast it loads on a phone, whether Google can read it, and the three fixes that matter most.',
+      'Test your business website for free. See how fast it loads on a phone, whether Google can read it, and the three fixes that matter most.',
     h1: 'Free digital check',
   },
   {
     path: '/process',
     title: 'Our Process | Apex Studios',
-    description: 'How Apex Studios takes a hotel, lodge or restaurant website from the first call to launch and handover.',
+    description: 'How Apex Studios takes a business website from the first call to launch and handover.',
   },
   {
     path: '/about',
     title: 'About Apex Studios | Nairobi Digital Studio',
     description:
-      'Apex Studios is a Nairobi digital studio that builds websites, M-Pesa payments, WhatsApp automation, AI assistants and brands for hotels, lodges and restaurants across Kenya.',
+      'Apex Studios is a Nairobi digital studio that builds websites, M-Pesa payments, WhatsApp automation, AI assistants and brands for businesses across Kenya.',
   },
   {
     path: '/contact',
     title: 'Contact Apex Studios | Start a Project in Kenya',
     description:
-      'Tell Apex Studios about your hotel, lodge or restaurant. Share what you need and we will reply with the next step.',
+      'Tell Apex Studios about your business. Share what you need and we will reply with the next step.',
   },
   {
     path: '/refer',
     title: 'Refer a Client | Apex Studios',
     description:
-      'Know a hotel, lodge or restaurant that needs a better website? Introduce them to Apex Studios and earn a reward when they become a client.',
+      'Know a business that needs a better website? Introduce them to Apex Studios and earn a reward when they become a client.',
   },
   {
     path: '/privacy',
@@ -159,7 +159,7 @@ if (publishedArticles.length) {
   routes.push({
     path: '/articles',
     title: 'Articles | Apex Studios',
-    description: 'Practical articles on websites for hotels, lodges and restaurants in Kenya.',
+    description: 'Practical articles on websites for businesses in Kenya.',
     // The index changes when its newest article does.
     lastmod: publishedArticles.map((a) => a.updated || a.date).filter(Boolean).sort().pop(),
   })
@@ -319,7 +319,7 @@ function homeShell(route, linksHtml, reach) {
     `</div><div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink via-ink/80 to-transparent"></div></div>` +
     `<div class="relative z-10 -mt-[100svh] flex h-svh flex-col items-center justify-end px-gutter pb-8 text-center">` +
     `<h1 class="mx-auto mb-4 max-w-4xl text-balance text-[clamp(1.75rem,min(5vw,7svh),4.25rem)]">${text(route.h1)}</h1>` +
-    `<p class="max-w-2xl text-sm text-paper/80 md:text-base">I&#39;m ${text(s.name)}. I build the digital systems hotels, lodges and restaurants run on: websites, M-Pesa payments, WhatsApp automation and AI assistants that turn visitors into direct bookings, orders and paying guests.</p>` +
+    `<p class="max-w-2xl text-sm text-paper/80 md:text-base">I&#39;m ${text(s.name)}. I build the digital systems businesses run on: websites, M-Pesa payments, WhatsApp automation and AI assistants that turn visitors into enquiries, orders and paying customers.</p>` +
     `<div class="mt-6 flex flex-wrap gap-3 justify-center">` +
     `<a href="/free-check" class="rounded-full bg-paper px-8 py-4 text-sm font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-amber">Get a free digital check</a>` +
     (wa ? `<a href="${attr(wa)}" target="_blank" rel="noreferrer" class="rounded-full border border-paper/25 px-8 py-4 text-sm font-semibold uppercase tracking-wider transition-colors hover:border-amber hover:text-amber">Chat on WhatsApp</a>` : '') +
@@ -439,7 +439,7 @@ writeFileSync(
 const llmsLines = [
   `# ${SITE_NAME}`,
   '',
-  `> ${SITE_NAME} is a digital studio in Nairobi, Kenya. It builds websites, M-Pesa payments, WhatsApp automation, AI assistants, Google Business Profiles and branding for hotels, lodges and restaurants.`,
+  `> ${SITE_NAME} is a digital studio in Nairobi, Kenya. It builds websites, M-Pesa payments, WhatsApp automation, AI assistants, Google Business Profiles and branding for businesses.`,
   '',
   '## Services',
   ...servicePages.map(([path, p]) => `- [${serviceNames[path]}](${urlFor(path)}): ${p.description}`),
@@ -473,7 +473,7 @@ writeFileSync(
       type: 'text/markdown',
       url: `${SITE_URL}/llms.txt`,
       representativeQueries: [
-        'What services does Apex Studios offer hotels, lodges and restaurants?',
+        'What services does Apex Studios offer businesses?',
         'How do I contact Apex Studios?',
       ],
     }],

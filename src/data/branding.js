@@ -1,12 +1,12 @@
 export const branding = {
   path: '/branding',
-  title: 'Branding in Kenya for Hotels and Restaurants | Apex Studios',
+  title: 'Branding in Kenya for Businesses | Apex Studios',
   description:
-    'Logo, colour, typography and brand guidelines for hotels, lodges and restaurants in Kenya, consistent across signboards, menus, social media and your website.',
+    'Logo, colour, typography and brand guidelines for businesses in Kenya, consistent across signboards, menus, social media and your website.',
   label: 'Services',
   h1: 'Branding in Kenya',
   intro:
-    'A brand is how people recognise your business before they have tasted, stayed or spoken to anyone. We build identities for hotels, lodges, restaurants and local businesses, so the name on your signboard, menu, Google listing and website all feel like one place.',
+    'A brand is how people recognise your business before they have tasted, stayed or spoken to anyone. We build identities for businesses, so the name on your signboard, menu, Google listing and website all feel like one place.',
   sections: [
     {
       id: 'what-we-build',
@@ -51,7 +51,7 @@ export const branding = {
       id: 'why-it-matters',
       nav: 'Why a brand is worth it',
       title: 'Why a brand is worth the investment',
-      intro: 'Most guests choose between places that offer similar rooms, menus or prices. The brand is often what tips the decision.',
+      intro: 'Most customers choose between places that offer similar rooms, menus or prices. The brand is often what tips the decision.',
       blocks: [
         { h: 'Be recognised', p: 'A clear name and look are easier to spot, remember and recommend, from the roadside to the search results.' },
         { h: 'Build trust', p: 'A consistent look signals a business that is organised and cares about the details, before a customer walks in.' },

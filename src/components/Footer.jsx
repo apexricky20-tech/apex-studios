@@ -32,9 +32,9 @@ const makeColumns = (contact) => [
   {
     title: 'Solutions',
     links: [
-      ['Hotel Websites', '/services'],
-      ['Restaurant Websites', '/services'],
-      ['Lodge Websites', '/services'],
+      ['Shop Websites', '/services'],
+      ['Service Business Websites', '/services'],
+      ['Business Websites', '/services'],
       ['Online Ordering', '/services'],
     ],
   },
@@ -88,7 +88,7 @@ export default function Footer() {
             <Logo />
           </Link>
           <p className="mt-6 max-w-xs text-paper/70">
-            Websites, payments, automation and AI for hotels, lodges and restaurants, built to get you found and paid
+            Websites, payments, automation and AI for businesses, built to get you found and paid
             and booked.
           </p>
           <div className="mt-8 flex max-w-sm items-center justify-between gap-3 rounded-full border border-paper/20 p-2 pl-6">

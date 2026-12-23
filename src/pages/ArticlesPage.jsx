@@ -18,8 +18,8 @@ export default function ArticlesPage() {
             Straight talk on getting <span className="text-amber">booked</span>
           </h1>
           <p className="mx-auto mt-8 max-w-2xl text-lg text-muted md:text-xl">
-            Practical notes for hotels, lodges and restaurants in Kenya on websites, Google, M-Pesa and WhatsApp, and the
-            small decisions that turn visitors into guests and orders.
+            Practical notes for businesses in Kenya on websites, Google, M-Pesa and WhatsApp, and the
+            small decisions that turn visitors into customers and orders.
           </p>
         </header>
 

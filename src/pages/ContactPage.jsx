@@ -187,7 +187,7 @@ export default function ContactPage() {
       <title>Contact Apex Studios | Start a Project in Kenya</title>
       <meta
         name="description"
-        content="Tell Apex Studios about your hotel, lodge or restaurant. Share what you need and we will reply with the next step."
+        content="Tell Apex Studios about your business. Share what you need and we will reply with the next step."
       />
       <div className="mx-auto max-w-[1220px]">
         <Breadcrumbs items={[{ name: 'Contact' }]} />
@@ -289,7 +289,7 @@ export default function ContactPage() {
                   placeholder={
                     freeCheck
                       ? 'Link to your website or Google listing, and what you want more of: bookings, orders or calls.'
-                      : 'For example: we run a 12-room lodge and want guests to book directly.'
+                      : 'For example: we run a shop and want customers to order online.'
                   }
                   className={`${input} resize-y`}
                 />

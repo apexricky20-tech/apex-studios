@@ -1,7 +1,7 @@
 export const carePlans = {
   path: '/care-plans',
   title: 'Website Care Plans in Kenya | Apex Studios',
-  description: 'Monthly website care for hotels, lodges and restaurants in Kenya: updates, security, backups, speed checks, small content changes and support.',
+  description: 'Monthly website care for businesses in Kenya: updates, security, backups, speed checks, small content changes and support.',
   label: 'Services',
   h1: 'Website Care Plans',
   intro: 'A website needs looking after once it is live. A care plan keeps yours fast, secure and up to date every month, with a person you can message when something needs changing.',
@@ -102,7 +102,7 @@ export const carePlans = {
         },
         {
           h: 'Accurate information',
-          p: 'Wrong hours, prices or menus cost you guests, so changes are made quickly.'
+          p: 'Wrong hours, prices or menus cost you customers, so changes are made quickly.'
         },
         {
           h: 'One person to ask',

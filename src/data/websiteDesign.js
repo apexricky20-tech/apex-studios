@@ -65,7 +65,7 @@ export const websiteDesign = {
       title: 'Businesses across Kenya',
       intro: 'We work with businesses in Nairobi and across the country. Calls, WhatsApp and screen sharing mean location is not a barrier.',
       blocks: [
-        { h: 'Hotels and lodges', p: 'Rooms, rates, galleries and booking enquiries presented so a guest can decide and reach you in a few taps.' },
+        { h: 'Hotels and lodges', p: 'Rooms, rates, galleries and booking enquiries presented so a customer can decide and reach you in a few taps.' },
         { h: 'Restaurants and butcheries', p: 'Menus, locations, opening hours and delivery or ordering flows that work on a phone.' },
         { h: 'Other local businesses', p: 'Shops, clinics, schools, contractors and service companies that need a clear, credible website.' },
       ],

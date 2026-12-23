@@ -54,7 +54,7 @@ export default function WorkPage() {
           <p className="text-sm uppercase tracking-widest text-amber">Portfolio</p>
           <h1 className="mt-8 text-[clamp(3rem,9vw,8rem)] font-bold">Our Work</h1>
           <p className="mx-auto mt-8 max-w-xl text-xl text-muted md:text-2xl">
-            Selected projects for hotels, lodges, restaurants and other businesses in Kenya, each built to be found, trusted and used.
+            Selected projects for businesses in Kenya, each built to be found, trusted and used.
           </p>
         </div>
 

@@ -2,7 +2,7 @@ export const motionDesign = {
   path: '/motion-design',
   title: 'Motion Design and Animation in Kenya | Apex Studios',
   description:
-    'Motion design for hotels, lodges, restaurants and other businesses in Kenya: animated logos, short promo clips, social media videos and animation for your website.',
+    'Motion design for businesses in Kenya: animated logos, short promo clips, social media videos and animation for your website.',
   label: 'Services',
   h1: 'Motion Design',
   intro:

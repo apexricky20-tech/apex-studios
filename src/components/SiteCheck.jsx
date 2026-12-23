@@ -11,7 +11,7 @@ const STAGES = [
   'Opening your site on a mid-range phone',
   'Timing how fast it appears',
   'Checking what Google can read',
-  'Looking for things that block guests',
+  'Looking for things that block customers',
 ]
 
 const tone = (n) => (n >= 90 ? '#12b76a' : n >= 50 ? '#ff8200' : '#f04438')
@@ -106,7 +106,7 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
         {title}
       </Heading>
       <p className="mt-6 max-w-2xl text-lg text-muted">
-        {intro || 'Paste your website address. We test it on a simulated phone, the way a guest on mobile data sees it, and show you what is slowing it down or hiding it from Google.'}
+        {intro || 'Paste your website address. We test it on a simulated phone, the way a customer on mobile data sees it, and show you what is slowing it down or hiding it from Google.'}
       </p>
 
       <form onSubmit={run} className="mt-10 flex max-w-2xl flex-col gap-3 sm:flex-row" noValidate>
@@ -120,7 +120,7 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
           autoComplete="url"
           autoCapitalize="none"
           spellCheck="false"
-          placeholder="yourlodge.co.ke"
+          placeholder="yourbusiness.co.ke"
           value={url}
           onChange={(e) => setUrl(e.target.value)}
           disabled={state === 'working'}

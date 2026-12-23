@@ -55,7 +55,7 @@ export default function ModelShowcase({ model }) {
           {model.title || 'Turn it with your finger'}
         </h2>
         <p className="mt-4 text-muted">
-          {model.caption || 'This is a live 3D model, not a video. On your website, guests can turn a room, a dish or a product themselves before they book or buy.'}
+          {model.caption || 'This is a live 3D model, not a video. On your website, customers can turn a room, a dish or a product themselves before they book or buy.'}
         </p>
         <Link to="/free-check" className="mt-6 inline-block border-b border-paper pb-0.5 text-sm font-semibold transition-colors hover:border-amber hover:text-amber">
           Want this on your site? Start with a free digital check &rsaquo;

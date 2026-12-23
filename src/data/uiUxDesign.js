@@ -2,7 +2,7 @@ export const uiUxDesign = {
   path: '/ui-ux-design',
   title: 'UI/UX Design for Websites and Apps in Kenya | Apex Studios',
   description:
-    'UI/UX design for hotels, lodges, restaurants and other businesses in Kenya: user flows, wireframes, clickable prototypes and screen design for websites, booking and ordering.',
+    'UI/UX design for businesses in Kenya: user flows, wireframes, clickable prototypes and screen design for websites, booking and ordering.',
   label: 'Services',
   h1: 'UI/UX Design',
   intro:
@@ -16,7 +16,7 @@ export const uiUxDesign = {
       blocks: [
         {
           h: 'User flows',
-          p: 'A map of the steps a guest takes, from landing on your page to booking, ordering or calling, with the extra steps removed.'
+          p: 'A map of the steps a customer takes, from landing on your page to booking, ordering or calling, with the extra steps removed.'
         },
         {
           h: 'Wireframes',
@@ -88,7 +88,7 @@ export const uiUxDesign = {
         },
         {
           h: 'Prototype and test',
-          p: 'We put the prototype in front of real people, ideally your guests or staff, and adjust what confuses them.'
+          p: 'We put the prototype in front of real people, ideally your customers or staff, and adjust what confuses them.'
         },
         {
           h: 'Hand over',
