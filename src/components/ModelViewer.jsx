@@ -30,6 +30,7 @@ class Turn {
   vy = 0
   x = 0
   y = 0
+  yaw = -0.65
   down(e) {
     this.active = this.touched = true
     this.x = e.clientX
@@ -74,15 +75,30 @@ function Model({ src, drag }) {
     const size = box.getSize(new Vector3())
     const centre = box.getCenter(new Vector3())
     const k = 1.8 / Math.max(size.x, size.y, size.z || 1, 1e-6)
-    return { scene, k, centre }
+    // Parts named "wall-..." are cut away while they stand between the viewer and the room.
+    // The window and sill go with the back wall they are fixed to.
+    const walls = []
+    scene.traverse((part) => {
+      if (!part.name.startsWith('wall-')) return
+      const out = new Box3().setFromObject(part).getCenter(new Vector3()).sub(centre).setY(0).normalize()
+      const fixed = part.name === 'wall-back' ? ['window', 'sill'].map((n) => scene.getObjectByName(n)) : []
+      walls.push({ out, parts: [part, ...fixed.filter(Boolean)] })
+    })
+    return { scene, k, centre, walls }
   }, [gltf])
 
   useFrame((_, delta) => {
-    if (group.current) drag.apply(group.current, delta)
+    if (!group.current) return
+    drag.apply(group.current, delta)
+    const yaw = group.current.rotation.y
+    fit.walls.forEach(({ out, parts }) => {
+      const seen = out.z * Math.cos(yaw) - out.x * Math.sin(yaw) < 0.15
+      parts.forEach((part) => (part.visible = seen))
+    })
   })
 
   return (
-    <group ref={group} scale={fit.k}>
+    <group ref={group} scale={fit.k} rotation-y={drag.yaw}>
       <primitive object={fit.scene} position={[-fit.centre.x, -fit.centre.y, -fit.centre.z]} />
     </group>
   )
@@ -106,7 +122,7 @@ export default function ModelViewer({ src, alt, visible }) {
       className="h-full w-full cursor-grab touch-pan-y active:cursor-grabbing focus-visible:outline focus-visible:outline-2 focus-visible:outline-amber"
     >
       <Canvas
-        camera={{ position: [0, 0.4, 4.2], fov: 38 }}
+        camera={{ position: [0, 1.9, 3.8], fov: 38 }}
         dpr={[1, 1.5]}
         frameloop={visible ? 'always' : 'never'}
         gl={{ alpha: true, antialias: true, powerPreference: 'low-power' }}
