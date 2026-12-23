@@ -312,19 +312,19 @@ function homeShell(route, linksHtml, reach) {
   return (
     `<div class="shell-hero relative" data-path="/">` +
     `<div class="sticky top-0 z-0 h-svh overflow-hidden bg-ink">` +
-    `<div class="absolute inset-x-0 bottom-[46svh] top-20 flex justify-center md:bottom-[36svh]">` +
+    `<div class="absolute inset-x-0 bottom-[54svh] top-20 flex justify-center md:bottom-[40svh]">` +
     (portrait
       ? `<img src="${attr(portrait)}" alt="${attr(`Portrait of ${s.name}, founder of Apex Studios`)}" fetchpriority="high" class="h-full w-auto max-w-full object-contain" style="mask-image:${fade};-webkit-mask-image:${fade}" />`
       : '') +
     `</div><div class="absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-ink via-ink/80 to-transparent"></div></div>` +
     `<div class="relative z-10 -mt-[100svh] flex h-svh flex-col items-center justify-end px-gutter pb-8 text-center">` +
-    `<h1 class="sr-only">${text(route.h1)}</h1>` +
-    `<p class="max-w-2xl text-base text-paper md:text-lg">I&#39;m ${text(s.name)}. I build the digital systems hotels, lodges and restaurants run on: websites, M-Pesa payments, WhatsApp automation and AI assistants that turn visitors into direct bookings, orders and paying guests.</p>` +
+    `<h1 class="mx-auto mb-4 max-w-4xl text-balance text-[clamp(1.75rem,min(5vw,7svh),4.25rem)]">${text(route.h1)}</h1>` +
+    `<p class="max-w-2xl text-sm text-paper/80 md:text-base">I&#39;m ${text(s.name)}. I build the digital systems hotels, lodges and restaurants run on: websites, M-Pesa payments, WhatsApp automation and AI assistants that turn visitors into direct bookings, orders and paying guests.</p>` +
     `<div class="mt-6 flex flex-wrap gap-3 justify-center">` +
     `<a href="/free-check" class="rounded-full bg-paper px-8 py-4 text-sm font-semibold uppercase tracking-wider text-ink transition-colors hover:bg-amber">Get a free digital check</a>` +
     (wa ? `<a href="${attr(wa)}" target="_blank" rel="noreferrer" class="rounded-full border border-paper/25 px-8 py-4 text-sm font-semibold uppercase tracking-wider transition-colors hover:border-amber hover:text-amber">Chat on WhatsApp</a>` : '') +
     `</div>` +
-    `<ul class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-paper/70">` +
+    `<ul class="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs text-paper/70 max-md:px-14">` +
     (s.available !== false
       ? `<li class="flex items-center gap-2 text-paper"><span class="relative flex h-2 w-2" aria-hidden="true"><span class="relative inline-flex h-2 w-2 rounded-full bg-[#12b76a]"></span></span>${text(s.availability)}</li>`
       : '') +

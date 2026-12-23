@@ -544,3 +544,7 @@ a:focus-visible, button:focus-visible, summary:focus-visible {
 
 /* the first screen was already painted from the HTML: do not replay its intro (see Hero.jsx) */
 .no-intro { animation: none !important; }
+
+/* keep the background network behind the words, not across them */
+.ambient-field canvas { opacity: 0.6; }
+@media (max-width: 767px) { .ambient-field canvas { opacity: 0.3; } }

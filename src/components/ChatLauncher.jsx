@@ -614,10 +614,10 @@ export default function ChatLauncher() {
           aria-haspopup="dialog"
           aria-expanded="false"
           aria-controls="apex-chat"
-          className="chat-launcher fixed bottom-5 right-5 z-40 flex items-center gap-3 rounded-[999px] bg-ink/90 py-2 pl-2 pr-5 text-left shadow-lg shadow-black/50 backdrop-blur transition-transform hover:scale-[1.03] md:bottom-8 md:right-8"
+          className="chat-launcher fixed bottom-5 right-5 z-40 flex items-center gap-3 rounded-[999px] bg-ink/90 p-2 text-left md:pr-5 shadow-lg shadow-black/50 backdrop-blur transition-transform hover:scale-[1.03] md:bottom-8 md:right-8"
         >
           <Avatar size={44} live />
-          <span className="leading-tight">
+          <span className="sr-only leading-tight md:not-sr-only">
             <span className="block text-sm font-semibold">Chat with Ney</span>
             <span className="block text-xs text-paper/60">{unread ? 'New reply waiting' : 'Apex Studios assistant · online'}</span>
           </span>
