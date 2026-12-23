@@ -1,6 +1,7 @@
 import { Link } from 'react-router-dom'
 import { useVisibleProjects } from '../lib/content'
 import { forProject } from '../data/testimonials'
+import { interactionsFor } from '../data/listings'
 import { useMorphTo } from '../lib/morph'
 import { warmProject } from '../lib/warm'
 
@@ -8,7 +9,7 @@ function Card({ project, index }) {
   const morph = useMorphTo()
   const voice = forProject(project.slug)[0]
   const external = false
-  const cls = `group relative block aspect-[4/3] w-full overflow-hidden rounded-2xl border border-paper/10 bg-gradient-to-br from-neutral-800 to-neutral-950 md:w-[46%] ${
+  const cls = `work-wipe group relative block aspect-[4/3] w-full overflow-hidden rounded-2xl border border-paper/10 bg-gradient-to-br from-neutral-800 to-neutral-950 md:w-[46%] ${
     index % 2 ? 'md:ml-auto' : ''
   }`
   const inner = (
@@ -27,7 +28,12 @@ function Card({ project, index }) {
         <h3 className="text-3xl transition-colors group-hover:text-amber md:text-4xl">
           {project.title}
         </h3>
-        <p className="mt-2 text-sm text-paper/70">{project.category}</p>
+        <p className="mt-2 text-sm text-paper/70">
+          {project.category}
+          {interactionsFor(project.slug) > 0 && (
+            <span className="text-amber"> · {interactionsFor(project.slug)} Google interactions</span>
+          )}
+        </p>
         {voice && (
           <p className="mt-3 hidden max-w-md text-sm italic text-paper/60 md:block">
             &ldquo;{voice.short}&rdquo; <span className="not-italic">&mdash; {voice.name}</span>

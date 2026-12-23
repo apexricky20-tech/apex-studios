@@ -29,9 +29,9 @@ export const projects = [
         note: 'Measured on 4 November 2026',
       },
       {
-        label: 'Google Business Profile interactions, last 28 days',
-        value: 'Branch 1: 106 · Branch 2: 86 · 192 combined',
-        note: 'Calls, direction requests, website clicks and other actions taken from the two Google listings',
+        label: 'Google Business Profile interactions',
+        value: 'Branch 1: 186 · Branch 2: 139 · 325 combined',
+        note: 'Calls, direction requests, website clicks and other actions on the two Google listings, as shown on 23 December 2026',
       },
     ],
     published: true,
@@ -82,9 +82,9 @@ export const projects = [
     year: '2026',
     results: [
       {
-        label: 'Google Business Profile interactions, last 28 days',
-        value: '169 customer interactions',
-        note: 'Total actions taken from the profile, as reported in Google Business Profile',
+        label: 'Google Business Profile interactions',
+        value: '206 customer interactions',
+        note: 'As shown in Google Business Profile on 23 December 2026',
       },
     ],
     published: true,
@@ -107,9 +107,9 @@ export const projects = [
     year: '2026',
     results: [
       {
-        label: 'Google Business Profile interactions, last 28 days',
-        value: '234 customer interactions',
-        note: 'Total actions taken from the profile, as reported in Google Business Profile',
+        label: 'Google Business Profile interactions',
+        value: '259 customer interactions',
+        note: 'As shown in Google Business Profile on 23 December 2026',
       },
     ],
     published: true,
