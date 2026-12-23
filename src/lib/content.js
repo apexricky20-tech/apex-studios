@@ -14,9 +14,14 @@ const subscribe = (fn) => {
 
 // The dashboard saves a fixed set of project fields, so a video or before picture added in src/data/projects.js
 // would vanish once the dashboard list is saved. They are carried over by slug instead.
+const isGoogle = (r) => r.label?.startsWith('Google Business Profile interactions')
 const withMedia = (p) => {
   const d = projectsDefault.find((x) => x.slug === p.slug)
-  return d && (d.video || d.before) ? { ...p, video: d.video, before: d.before } : p
+  if (!d) return p
+  // Google figures always come from src/data/projects.js, so an older dashboard save cannot show stale numbers.
+  const google = d.results?.find(isGoogle)
+  const results = google ? p.results?.map((r) => (isGoogle(r) ? google : r)) : p.results
+  return { ...p, results, ...((d.video || d.before) && { video: d.video, before: d.before }) }
 }
 
 export function applyContent(c = {}) {
