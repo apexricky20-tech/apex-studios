@@ -14,7 +14,6 @@ const SCENES = {
   '/whatsapp-automation': 'whatsapp',
   '/ai-assistant': 'assistant',
   '/care-plans': 'care',
-  '/3d-creation': 'threeD',
   '/ui-ux-design': 'uiux',
   '/motion-design': 'motion',
   '/process': 'process',
@@ -29,7 +28,8 @@ const SCENES = {
 
 export function sceneFor(pathname) {
   const p = pathname.replace(/\/+$/, '') || '/'
-  if (p === '/') return null
+  // Home and 3D Creation have their own 3D up front, so no background scene behind it.
+  if (p === '/' || p === '/3d-creation') return null
   if (SCENES[p]) return SCENES[p]
   if (p.startsWith('/work/')) return 'work'
   if (p.startsWith('/articles/')) return 'articles'

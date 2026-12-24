@@ -13,7 +13,6 @@ export const SCENES = {
   whatsapp: S.WhatsappScene,
   assistant: S.AssistantScene,
   care: S.CareScene,
-  threeD: S.ThreeDScene,
   uiux: S.UiUxScene,
   motion: S.MotionScene,
   process: S.ProcessScene,

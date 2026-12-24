@@ -17,7 +17,6 @@ import {
   Path,
   QuadraticBezierCurve3,
   Shape,
-  TorusKnotGeometry,
   Vector2,
   Vector3,
 } from 'three'
@@ -931,37 +930,6 @@ export function LostScene() {
 
 export function TermsScene() {
   return <SheetsScene seal />
-}
-
-// ---------- /3d-creation : a faceted model on a turntable, with its axes ----------
-
-const knot = once(() => new TorusKnotGeometry(0.55, 0.17, 28, 5, 2, 3))
-const axes = once(() => fromPoints([-1.3, 0, 0, 1.3, 0, 0, 0, -0.1, 0, 0, 1.3, 0, 0, 0, -1.3, 0, 0, 1.3]))
-
-export function ThreeDScene() {
-  const model = useRef(null)
-  const table = useRef(null)
-  useFrame(({ clock }) => {
-    const t = clock.elapsedTime
-    if (model.current) {
-      model.current.rotation.y = t * 0.45
-      model.current.position.y = 0.45 + Math.sin(t * 0.8) * 0.05
-    }
-    if (table.current) table.current.rotation.y = -t * 0.12
-  })
-  return (
-    <group rotation={[0.3, 0, 0]}>
-      <Wire ref={model} geometry={knot()} color={AMBER} opacity={0.85} fill={0.07} angle={4} />
-      <group ref={table} position={[0, -0.75, 0]} rotation={[-Math.PI / 2, 0, 0]}>
-        <Ring radius={1.1} opacity={0.4} />
-        <Ring radius={1.45} opacity={0.2} />
-        <Ring radius={1.8} opacity={0.1} />
-        <Seg geometry={segments([[-1.1, 0, 0], [1.1, 0, 0]])} opacity={0.15} />
-        <Seg geometry={segments([[0, -1.1, 0], [0, 1.1, 0]])} opacity={0.15} />
-      </group>
-      <Seg geometry={axes()} position={[-1.5, -0.7, 0]} opacity={0.3} scale={0.5} />
-    </group>
-  )
 }
 
 // ---------- /ui-ux-design : two screens, and a tap that carries a user from one to the next ----------
