@@ -53,8 +53,9 @@ export default function PrivacyPage() {
         </p>
         <p>
           <strong className="font-medium text-paper">The free digital check.</strong> When you run it, the website address
-          you type is sent to Google PageSpeed Insights, which tests that site and sends back scores. We do not store the
-          address or the result. If you choose to send the result to us on WhatsApp, it is sent as a normal WhatsApp message.
+          you type is sent to Google PageSpeed Insights, which tests that site and sends back scores. We also read its
+          public homepage to look for missing basics. The address and result are cached for up to an hour, so a repeat
+          check is instant. If you choose to send the result to us on WhatsApp, it is sent as a normal WhatsApp message.
         </p>
         <p>
           <strong className="font-medium text-paper">Visit statistics.</strong> We may use Cloudflare Web Analytics to see

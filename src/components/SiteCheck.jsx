@@ -95,7 +95,7 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
 
   const host = result?.url ? result.url.replace(/^https?:\/\//, '').replace(/\/$/, '') : ''
   const message = result
-    ? `Hi Apex Studios, I ran the free check on ${host}. Speed ${result.scores.performance ?? '-'}/100, Search ${result.scores.seo ?? '-'}/100, Accessibility ${result.scores.accessibility ?? '-'}/100. I'd like you to look at it and tell me what to fix first.`
+    ? `Hi Apex Studios, I ran the free check on ${host}. Speed ${result.scores.performance ?? '-'}/100, Search ${result.scores.seo ?? '-'}/100, Accessibility ${result.scores.accessibility ?? '-'}/100. ${result.gaps?.length ? `It also listed ${result.gaps.length} thing(s) my homepage could add. ` : ''}I'd like the free human review.`
     : ''
   const wa = waHref(whatsapp, message)
 
@@ -193,7 +193,7 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
 
             {result.issues.length > 0 ? (
               <div className="mt-10 border-t border-paper/10 pt-8">
-                <h3 className="text-2xl md:text-3xl">What is costing you the most</h3>
+                <h3 className="text-2xl md:text-3xl">What to fix first</h3>
                 <ol className="mt-6 space-y-4">
                   {result.issues.map((i, n) => (
                     <li key={i.id} className="flex gap-4">
@@ -207,8 +207,31 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
                 </ol>
               </div>
             ) : (
-              <p className="mt-10 border-t border-paper/10 pt-8 text-lg">Nothing major is holding this site back. Well done.</p>
+              <p className="mt-10 border-t border-paper/10 pt-8 text-lg">The automated speed and search test found nothing major.</p>
             )}
+
+            {result.gaps?.length > 0 && (
+              <div className="mt-10 border-t border-paper/10 pt-8">
+                <h3 className="text-2xl md:text-3xl">Where you could win more customers</h3>
+                <p className="mt-2 text-sm text-muted">From your homepage&apos;s code. Some of these may be on other pages.</p>
+                <ul className="mt-6 space-y-4">
+                  {result.gaps.map((g) => (
+                    <li key={g.id} className="border-l-2 border-amber pl-4">
+                      <span className="block text-lg">{g.title}</span>
+                      <span className="text-sm text-muted">{g.detail}</span>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            )}
+
+            {/* The part no test can do, offered every time: the reason to get in touch even with a high score. */}
+            <div className="mt-10 rounded-2xl border border-amber/40 p-6">
+              <h3 className="text-2xl">A test cannot tell you if customers trust your site</h3>
+              <p className="mt-2 text-muted">
+                We can look at your photos, wording and booking steps by hand, free, and send you what we would improve first.
+              </p>
+            </div>
 
             <div className="mt-10 flex flex-wrap items-center gap-3">
               {wa && (
@@ -225,11 +248,11 @@ export default function SiteCheck({ id = 'free-check', heading = 'h2', title = '
                 to="/contact?offer=free-check"
                 className="rounded-full border border-paper/25 px-8 py-4 text-sm font-semibold uppercase tracking-wider transition-colors hover:border-amber hover:text-amber"
               >
-                Get the written check
+                Get my free review
               </Link>
             </div>
             <p className="mt-6 text-xs text-muted">
-              Measured by Google PageSpeed Insights. Scores move a little from one run to the next, so treat them as a guide. We do not store your result.
+              Measured by Google PageSpeed Insights. Scores move a little from one run to the next, so treat them as a guide. Your result is kept for up to an hour so a repeat check is instant.
             </p>
           </div>
         )}
