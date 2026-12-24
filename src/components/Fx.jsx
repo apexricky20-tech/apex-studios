@@ -13,6 +13,23 @@ export default function Fx() {
     const root = document.documentElement
     const undo = []
 
+    // Pond ripple: a ring spreads from where a round button or link is pressed. It lives on <body>, so it
+    // never shifts layout and outlasts the page change that the press may start.
+    if (FX.ripple) {
+      const ripple = (e) => {
+        if (!e.target.closest?.('a[class*="rounded-full"], button[class*="rounded-full"]')) return
+        const ring = document.createElement('span')
+        ring.className = 'pond-ripple'
+        ring.setAttribute('aria-hidden', 'true')
+        ring.style.left = `${e.clientX}px`
+        ring.style.top = `${e.clientY}px`
+        ring.addEventListener('animationend', () => ring.remove())
+        document.body.append(ring)
+      }
+      window.addEventListener('pointerdown', ripple, { passive: true })
+      undo.push(() => window.removeEventListener('pointerdown', ripple))
+    }
+
     if (FX.progressBar && bar.current) {
       const el = bar.current
       let raf = 0

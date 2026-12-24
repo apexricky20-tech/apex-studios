@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom'
 import { useContact } from '../lib/content'
+import { FX } from '../lib/fx'
 
 const links = [
   ['Home', '/'],
@@ -12,6 +13,13 @@ export default function NotFound() {
   const { whatsapp } = useContact()
   return (
     <div className="mx-auto max-w-4xl px-gutter pb-24 pt-40">
+      {FX.shatter && (
+        <div className="shatter" aria-hidden="true">
+          {Array.from({ length: 24 }, (_, i) => (
+            <i key={i} style={{ '--x': i % 4, '--y': Math.floor(i / 8), '--odd': i % 2, '--d': `${((i * 7) % 11) * 45}ms` }} />
+          ))}
+        </div>
+      )}
       <title>Page not found | Apex Studios</title>
       <meta name="robots" content="noindex" />
       <p className="text-sm uppercase tracking-widest text-muted">Error 404</p>

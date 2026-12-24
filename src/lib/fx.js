@@ -7,6 +7,9 @@ export const FX = {
   parallax: true, // hero portrait drifts slightly with the mouse (desktop only)
   pageFade: true, // gentle fade when moving between pages
   gem: true, // the 3D liquid-metal blob at the bottom of the home page (desktop and phones)
+  ripple: true, // a ring spreads from a pressed round button (desktop and phones)
+  silk: true, // silk ribbons above the footer that move only as you scroll
+  shatter: true, // the 404 page opens behind a pane of glass that falls away
   scenes: true, // the faint 3D model behind each inner page
 }
 
